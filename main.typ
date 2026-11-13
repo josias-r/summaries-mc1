@@ -46,5 +46,6 @@
     include "sections/04_digital_sensors.typ",
     include "sections/05_hw_timer_to_dispatcher.typ",
     include "sections/06_rtos.typ",
+    include "sections/07_partitioning_reactive_systems.typ",
   )
 ]
