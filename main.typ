@@ -36,6 +36,18 @@
     inset: 0.3em,
   )
 }
+#show heading.where(level: 3): it => {
+  set text(fill: black, weight: "bold", style: "italic", size: 5pt)
+  set align(center)
+  set block(above: 0em, below: 0em)
+  rect(
+    fill: luma(245),
+    stroke: 0.5pt + black,
+    width: 100%,
+    it.body,
+    inset: 0.3em,
+  )
+}
 
 
 #columns(4, gutter: 0pt)[
@@ -47,5 +59,6 @@
     include "sections/05_hw_timer_to_dispatcher.typ",
     include "sections/06_rtos.typ",
     include "sections/07_partitioning_reactive_systems.typ",
+    include "sections/08_handling_data.typ",
   )
 ]
