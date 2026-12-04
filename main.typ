@@ -61,5 +61,6 @@
     include "sections/07_partitioning_reactive_systems.typ",
     include "sections/08_handling_data.typ",
     include "sections/09_verification.typ",
+    include "sections/10_watchdogs.typ",
   )
 ]
