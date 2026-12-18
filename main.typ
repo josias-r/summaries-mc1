@@ -62,5 +62,6 @@
     include "sections/08_handling_data.typ",
     include "sections/09_verification.typ",
     include "sections/10_watchdogs.typ",
+    include "sections/11_security.typ",
   )
 ]
